@@ -6,7 +6,7 @@ this document, this document wins.
 
 All rules below were confirmed by the organization owner on 2026-11-28.
 Two items are open and are marked **Open**: the license for new original
-files, and the automated DCO check (decided, but not built yet).
+files, and making the DCO check a required check.
 
 ## 1. Repositories
 
@@ -80,9 +80,10 @@ submit the work under the project's license.
 
 Repository settings (web-based commit sign-off) cover only commits made in
 GitHub's web editor. Commits pushed from a terminal are not checked by that
-setting. **Decided:** an automated DCO check will fail any pull request
-containing a commit without a `Signed-off-by:` line. **Open:** this check is
-not in place yet.
+setting. **Decided:** an automated DCO check fails any pull request
+containing a commit without a `Signed-off-by:` line. It runs in `smaports`
+and `org-policy`. **Open:** it is not yet a required check, so maintainers
+also look at sign-off by hand until it is.
 
 ## 4. AI assistance must be disclosed
 
