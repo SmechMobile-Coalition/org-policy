@@ -52,10 +52,13 @@ first. The Libre and postmarketOS/Nura community is told about SmechMobile, and
 each owner is invited to contribute by opening a pull request against
 `submissions`.
 - If an owner contributes, the work comes in through that pull request.
-- If an owner declines, or does not respond, the work may be placed in
-  `retrieved`.
+- If an owner says no, the work is never copied, and we keep honoring that.
+- If an owner does not respond, the work may be placed in `retrieved` after
+  **30 days** from the day the owner was notified. This applies only to work
+  with a clear license (see below).
 
-**Open:** how long to wait for a reply before using `retrieved`.
+**Decided:** the owner is notified first, and the 30 days start from that
+notice, not from the day we found the work.
 
 **Decided:** every item in `retrieved` records, in its commit message or a
 `PROVENANCE` file: where it came from (URL), who wrote it, the retrieval date,
