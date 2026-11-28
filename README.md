@@ -12,8 +12,7 @@ files, and the automated DCO check (decided, but not built yet).
 
 | Repository | What belongs there |
 |---|---|
-| `pmaports` | The original upstream pmaports repository (postmarketOS, now Nura), kept whole and
-with its original repository structure. Everything upstream ships is there, with one exception: SM-T220 packages (see below). |
+| `pmaports` | The original upstream pmaports repository (postmarketOS, now Nura), kept whole, with its original repository structure. Everything upstream ships is there, with one exception: SM-T220 packages (see below). |
 | `smaports` | Everything that lands in SmechMobile and does **not** go to postmarketOS/Nura: our ports, kernels, device packages and patches. |
 | `org-policy` | This document. |
 
