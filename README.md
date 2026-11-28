@@ -60,6 +60,9 @@ each owner is invited to contribute by opening a pull request against
 **Decided:** the owner is notified first, and the 30 days start from that
 notice, not from the day we found the work.
 
+**Decided:** notices are sent automatically, one per repository, and say clearly
+that they are automated. A person reads any reply.
+
 **Decided:** every item in `retrieved` records, in its commit message or a
 `PROVENANCE` file: where it came from (URL), who wrote it, the retrieval date,
 and its license. Authorship and license files are kept exactly as found.
