@@ -25,7 +25,8 @@ files, and the automated DCO check (decided, but not built yet).
 
 ## 2. Branches
 
-Both `pmaports` and `smaports` use these branches.
+`smaports` uses all four branches. `pmaports` has no `retrieved` branch:
+`retrieved` exists only in `smaports`.
 
 | Branch | Purpose |
 |---|---|
@@ -44,11 +45,23 @@ Both `pmaports` and `smaports` use these branches.
 - Nothing moves out of `retrieved` without a review of its license and origin.
 
 ### Rules for `retrieved`
-**Decided:** every item brought into `retrieved` records, in its commit message
-or a `PROVENANCE` file: where it came from (URL), who wrote it, the retrieval
-date, and its license. Authorship and license files are kept exactly as found.
-If the license is missing or unclear, it stays out of the other branches until
-that is resolved.
+**Decided:** work found elsewhere is not copied into any of our repositories at
+first. The Libre and postmarketOS/Nura community is told about SmechMobile, and
+each owner is invited to contribute by opening a pull request against
+`submissions`.
+- If an owner contributes, the work comes in through that pull request.
+- If an owner declines, or does not respond, the work may be placed in
+  `retrieved`.
+
+**Open:** how long to wait for a reply before using `retrieved`.
+
+**Decided:** every item in `retrieved` records, in its commit message or a
+`PROVENANCE` file: where it came from (URL), who wrote it, the retrieval date,
+and its license. Authorship and license files are kept exactly as found.
+
+**Decided:** work without a clear license is never copied, not even into
+`retrieved`. It is listed as a link only, and its owner is asked to add a
+license.
 
 ## 3. Sign-off is required
 
