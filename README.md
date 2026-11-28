@@ -60,8 +60,9 @@ each owner is invited to contribute by opening a pull request against
 **Decided:** the owner is notified first, and the 30 days start from that
 notice, not from the day we found the work.
 
-**Decided:** notices are sent automatically, one per repository, and say clearly
-that they are automated. A person reads any reply.
+**Decided:** notices are written and sent by an AI assistant (an LLM), one per
+repository, on behalf of the organization owner. Each notice says so plainly. A
+human reads every reply.
 
 **Decided:** every item in `retrieved` records, in its commit message or a
 `PROVENANCE` file: where it came from (URL), who wrote it, the retrieval date,
