@@ -11,8 +11,8 @@ One item is open and marked **Open**: making the DCO check a required check.
 
 | Repository | What belongs there |
 |---|---|
-| `pmaports` | The original upstream pmaports repository (postmarketOS, now Nura), kept whole, with its original repository structure. Everything upstream ships is there, with one exception: SM-T220 packages (see below). |
-| `smaports` | Everything that lands in SmechMobile and does **not** go to postmarketOS/Nura: our ports, kernels, device packages and patches. |
+| `pmaports` | The upstream package tree mirror, kept with its original structure. SM-T220 packages live in smaports. |
+| `smaports` | Everything that lands in SmechMobile and does **not** go upstream: our ports, kernels, device packages and patches. |
 | `org-policy` | This document. |
 
 **Decided:**
@@ -32,7 +32,7 @@ One item is open and marked **Open**: making the DCO check a required check.
 
 | Branch | Purpose |
 |---|---|
-| `retrieved` | Scattered work we have found elsewhere (AI-assisted postmarketOS/Nura forks and GitHub repositories) and brought together. Kept for preservation and review, not endorsed. |
+| `retrieved` | Scattered work we have found elsewhere (AI-assisted SmechMobile-compatible forks and GitHub repositories) and brought together. Kept for preservation and review, not endorsed. |
 | `submissions` | New contributions. Open a pull request against this branch with your new port or change.  |
 | `maintained` | Ports that are actively maintained and that we stand behind. |
 | `archived` | Ports that are no longer maintained. Kept so the work is not lost. |
@@ -48,7 +48,7 @@ One item is open and marked **Open**: making the DCO check a required check.
 
 ### Rules for `retrieved`
 **Decided:** work found elsewhere is not copied into any of our repositories at
-first. The Libre and postmarketOS/Nura community is told about SmechMobile, and
+first. The mobile Linux community is informed about SmechMobile, and
 each owner is invited to contribute by opening a pull request against
 `submissions`.
 - If an owner contributes, the work comes in through that pull request.
@@ -122,7 +122,7 @@ Signed-off-by: <the human who takes responsibility>
 ## 6. Submitting upstream
 
 **Decided:**
-- Before sending anything to an upstream project (postmarketOS/Nura, the Linux
+- Before sending anything to an upstream project (the Linux
   kernel, or any other), read that project's current contribution and AI
   policies. If it does not accept AI-assisted contributions, do not send it.
 - Never send a patch to an upstream project on someone else's behalf without
