@@ -4,9 +4,9 @@ This repository holds the rules for everything in the **SmechMobile-Coalition**
 GitHub organization. If a repository, a branch or a contribution conflicts with
 this document, this document wins.
 
-Rules marked **Decided** come from the organization owner. Rules marked
-**Proposed** are drafts that still need the owner's confirmation. Nothing marked
-Proposed is in force yet.
+All rules below were confirmed by the organization owner on 2026-11-28.
+Two items are open and are marked **Open**: the license for new original
+files, and the automated DCO check (decided, but not built yet).
 
 ## 1. Repositories
 
@@ -30,13 +30,13 @@ Both `pmaports` and `smaports` use these branches.
 | Branch | Purpose |
 |---|---|
 | `retrieved` | Scattered work we have found elsewhere (AI-assisted postmarketOS/Nura forks and GitHub repositories) and brought together. Kept for preservation and review, not endorsed. |
-| `submissions` | New contributions. Open a pull request against this branch with your new port or change. *(Proposed name; the owner has not named this branch yet.)* |
+| `submissions` | New contributions. Open a pull request against this branch with your new port or change.  |
 | `maintained` | Ports that are actively maintained and that we stand behind. |
 | `archived` | Ports that are no longer maintained. Kept so the work is not lost. |
 
 **Decided:** these four branches exist and have the purposes above.
 
-**Proposed:**
+**Decided:**
 - A contribution enters `submissions` first and is moved to `maintained` only
   when someone commits to maintaining it.
 - A port with no maintainer activity for a long period moves to `archived`.
@@ -44,7 +44,7 @@ Both `pmaports` and `smaports` use these branches.
 - Nothing moves out of `retrieved` without a review of its license and origin.
 
 ### Rules for `retrieved`
-**Proposed:** every item brought into `retrieved` records, in its commit message
+**Decided:** every item brought into `retrieved` records, in its commit message
 or a `PROVENANCE` file: where it came from (URL), who wrote it, the retrieval
 date, and its license. Authorship and license files are kept exactly as found.
 If the license is missing or unclear, it stays out of the other branches until
@@ -64,8 +64,9 @@ submit the work under the project's license.
 
 Repository settings (web-based commit sign-off) cover only commits made in
 GitHub's web editor. Commits pushed from a terminal are not checked by that
-setting. **Proposed:** add an automated DCO check that fails any pull request
-containing a commit without a `Signed-off-by:` line.
+setting. **Decided:** an automated DCO check will fail any pull request
+containing a commit without a `Signed-off-by:` line. **Open:** this check is
+not in place yet.
 
 ## 4. AI assistance must be disclosed
 
@@ -73,7 +74,7 @@ SmechMobile welcomes AI-assisted work, and asks for honesty about it.
 
 **Decided:** AI assistance is disclosed, per commit.
 
-**Proposed format**, following kernel-style trailers:
+**Format**, following kernel-style trailers:
 
 ```
 Assisted-by: <tool and model>
@@ -87,7 +88,7 @@ Signed-off-by: <the human who takes responsibility>
 
 ## 5. Credit upstream
 
-**Proposed:**
+**Decided:**
 - Keep original authorship. When bringing in someone else's patches, keep their
   name and email on the commit (`git am` does this).
 - Keep every license header and license file.
@@ -97,7 +98,7 @@ Signed-off-by: <the human who takes responsibility>
 
 ## 6. Submitting upstream
 
-**Proposed:**
+**Decided:**
 - Before sending anything to an upstream project (postmarketOS/Nura, the Linux
   kernel, or any other), read that project's current contribution and AI
   policies. If it does not accept AI-assisted contributions, do not send it.
@@ -108,12 +109,12 @@ Signed-off-by: <the human who takes responsibility>
 
 **Decided:** upstream code keeps its upstream license.
 
-**Not yet decided:** the license for new original files in `smaports`. The
+**Open:** the license for new original files in `smaports`. The
 owner will choose one and record it here. Until then, new files carry the
 license of the project they modify (for example GPL-2.0 for Linux kernel files).
 
 ## 8. Changing this policy
 
-**Proposed:** changes to this policy go through a pull request that the
+**Decided:** changes to this policy go through a pull request that the
 organization owner approves. Rules marked Decided change only with the owner's
 explicit approval.
