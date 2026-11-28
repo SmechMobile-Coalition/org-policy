@@ -5,8 +5,7 @@ GitHub organization. If a repository, a branch or a contribution conflicts with
 this document, this document wins.
 
 All rules below were confirmed by the organization owner on 2026-11-28.
-Two items are open and are marked **Open**: the license for new original
-files, and making the DCO check a required check.
+One item is open and marked **Open**: making the DCO check a required check.
 
 ## 1. Repositories
 
@@ -126,9 +125,14 @@ Signed-off-by: <the human who takes responsibility>
 
 **Decided:** upstream code keeps its upstream license.
 
-**Open:** the license for new original files in `smaports`. The
-owner will choose one and record it here. Until then, new files carry the
-license of the project they modify (for example GPL-2.0 for Linux kernel files).
+**Decided:** new original work for ports in `smaports` is licensed under
+**GPL-3.0-or-later** (version 3 of the GPL, or any later version). Mark new files
+with `SPDX-License-Identifier: GPL-3.0-or-later`.
+
+Work that modifies or derives from upstream code keeps the upstream license,
+because we cannot relicense someone else's code. For example, Linux kernel files
+and patches stay GPL-2.0-only (or whatever their headers say), and files derived
+from MIT-licensed pmaports packaging keep their MIT notice.
 
 ## 8. Changing this policy
 
